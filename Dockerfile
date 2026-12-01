@@ -1,4 +1,4 @@
-FROM python:3.12-slim-bookworm
+FROM python:3.15-slim-bookworm
 ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 OSINT_HOST=0.0.0.0 OSINT_DATA_DIR=/data
 WORKDIR /app
 RUN addgroup --system osint && adduser --system --ingroup osint osint \
